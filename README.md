@@ -45,7 +45,10 @@ I'm an Electronics and Communication Engineering undergraduate interested in the
 
 ## Projects and experiments
 
-These are current or recent build areas. I'll link each project repository here as its code and documentation are published.
+### 🗺️ [Munich Interactive Map](https://github.com/Retired-Faliure/Retired_Faliure/tree/main/projects/munich-interactive-map)
+An interactive Python map of Munich built with Folium, featuring landmark markers, marker clustering, switchable basemaps, fullscreen viewing, and distance measurement.
+
+**Stack:** Python • Folium • OpenStreetMap • Leaflet
 
 ### 🎙️ Diya — Python voice assistant
 A desktop voice-assistant project exploring speech input, spoken responses, and assistant-style interactions.
