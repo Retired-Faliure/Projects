@@ -74,6 +74,12 @@ A collection of nine Arduino Uno and ESP32 projects, including an ultrasonic rad
 
 **Stack:** Arduino • ESP32 • C/C++ • Python • Sensors • TFT displays
 
+
+### ⚙️ [Advanced Arduino Project Collection](https://github.com/Retired-Faliure/Retired_Faliure/tree/main/projects/arduino/advanced)
+Ten additional embedded builds curated from a large Arduino archive: an ESP32 gesture-controlled mecanum rover, wireless sensor glove, HX711 smart scale with InfluxDB, fingerprint terminal, dual-axis solar tracker, smart parking demonstrator, visitor counter, follow-me robot, and GSM relay controller.
+
+**Stack:** Arduino • ESP32 • C/C++ • Python • MPU6050 • HX711 • INA219 • Sensors • GSM
+
 ## Currently learning
 
 - **C:** pointers, structures, memory, and writing reliable programs
