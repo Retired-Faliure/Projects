@@ -148,6 +148,30 @@ def seed_demo_models():
 def money_fare(fare_decimal: Decimal, passengers: int) -> Decimal:
     return (fare_decimal * Decimal(passengers)).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP)
 
+def parse_model_fields(name_text: str, availability_text: str, health_text: str, fare_text: str):
+    name = name_text.strip()
+    health = health_text.strip()
+    if not name:
+        raise ValueError("Train/model name is required.")
+    if len(name) > 200:
+        raise ValueError("Name must be 200 characters or fewer.")
+    try:
+        availability = int(availability_text.strip())
+    except ValueError:
+        raise ValueError("Availability must be a whole number.")
+    if availability < 0:
+        raise ValueError("Availability cannot be negative.")
+    if len(health) > 100:
+        raise ValueError("Health/status must be 100 characters or fewer.")
+    try:
+        fare = Decimal(fare_text.strip()).quantize(Decimal("0.01"))
+    except Exception:
+        raise ValueError("Fare must be a valid amount, such as 250 or 250.50.")
+    if not fare.is_finite() or fare < 0:
+        raise ValueError("Fare must be a finite, non-negative amount.")
+    return name, availability, health, fare
+
+
 # --- README & REPORT generator ---
 def write_readme_and_report():
     readme = f"""
@@ -548,8 +572,13 @@ class AdminPage(tb.Frame):
             if p: img_path.set(p)
         tb.Button(dlg, text="Browse", command=browse).grid(row=4,column=2)
         def add():
-            name = name_e.get().strip(); avail = int(avail_e.get().strip() or 0); health = health_e.get().strip()
-            fare = Decimal(fare_e.get().strip() or '0').quantize(Decimal('0.01'))
+            try:
+                name, avail, health, fare = parse_model_fields(
+                    name_e.get(), avail_e.get() or "0", health_e.get(), fare_e.get() or "0"
+                )
+            except ValueError as exc:
+                messagebox.showerror("Invalid model details", str(exc))
+                return
             p = img_path.get().strip()
             img_target = ''
             if p:
