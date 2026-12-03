@@ -69,6 +69,11 @@ An electronics project exploring microcontrollers, sensors, and hardware-softwar
 ### 🧠 Programming and DSA practice
 A growing collection of C and Python exercises focused on core programming, algorithms, edge cases, and problem-solving.
 
+### 🔧 [Arduino & Embedded Systems Portfolio](https://github.com/Retired-Faliure/Retired_Faliure/tree/main/projects/arduino)
+A collection of nine Arduino Uno and ESP32 projects, including an ultrasonic radar, Arduino–laptop voice assistant, TFT touchscreen calculator, animated display, image transfer, sensor-controlled lights and LED experiments.
+
+**Stack:** Arduino • ESP32 • C/C++ • Python • Sensors • TFT displays
+
 ## Currently learning
 
 - **C:** pointers, structures, memory, and writing reliable programs
