@@ -71,15 +71,20 @@ SAVE_FILE = Path(__file__).with_name("desert_rider_best.txt")
 
 def load_best():
     try:
-        return max(0, int(SAVE_FILE.read_text().strip()))
-    except (OSError, ValueError):
+        value = int(SAVE_FILE.read_text(encoding="utf-8").strip())
+        return max(0, value)
+    except (OSError, ValueError, UnicodeError):
         return 0
 
 
 def save_best(score):
+    # Replace the score file atomically so an interrupted write is less
+    # likely to leave a partially written high-score value.
     try:
-        SAVE_FILE.write_text(str(score))
-    except OSError:
+        temporary_file = SAVE_FILE.with_suffix(SAVE_FILE.suffix + ".tmp")
+        temporary_file.write_text(str(max(0, int(score))), encoding="utf-8")
+        temporary_file.replace(SAVE_FILE)
+    except (OSError, ValueError):
         pass
 
 
