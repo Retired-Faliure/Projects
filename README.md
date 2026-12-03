@@ -53,8 +53,15 @@ An interactive Python map of Munich built with Folium, featuring landmark marker
 ### 🎙️ Diya — Python voice assistant
 A desktop voice-assistant project exploring speech input, spoken responses, and assistant-style interactions.
 
-### 🏍️ 2D bike racing game
-A Pygame project focused on game loops, rendering, input handling, collision logic, menus, and scoring.
+### 🏍️ [Desert Rider: Extreme](https://github.com/Retired-Faliure/Retired_Faliure/tree/main/projects/desert-rider)
+A 2D Pygame motorcycle dodging game with traffic, obstacles, near-miss scoring, sound effects, pause/restart states, and local high-score saving.
+
+**Stack:** Python • Pygame
+
+### 🚆 [Railway Reservation System](https://github.com/Retired-Faliure/Retired_Faliure/tree/main/projects/railway-reservation)
+A desktop reservation-system prototype with a ttkbootstrap GUI, MySQL persistence, PBKDF2 password hashing, train browsing, transactional booking, cancellation, and admin model management.
+
+**Stack:** Python • Tkinter • ttkbootstrap • MySQL
 
 ### 🤖 Sensor-based robotics rover
 An electronics project exploring microcontrollers, sensors, and hardware-software interaction using Arduino and ESP32.
