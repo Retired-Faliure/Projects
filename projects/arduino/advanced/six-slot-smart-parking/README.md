@@ -23,3 +23,7 @@ This is a tabletop demonstrator, not a certified vehicle barrier. Do not connect
 
 ## Verification
 Source reviewed. Sensor polarity, gate timing, and servo travel must be tested with the actual model.
+
+## Hardware guide
+
+See [Wiring diagrams and hardware test plan](WIRING_AND_TESTING.md) before connecting components.
