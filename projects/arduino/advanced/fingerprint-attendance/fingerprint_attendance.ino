@@ -33,15 +33,15 @@ void setup() {
   lcd.print("ATTENDANCE DEMO");
   delay(500);
   finger.begin(57600);
-
- /* if (!finger.verifyPassword()) {        
+  if (!finger.verifyPassword()) {
     lcd.clear();
-    lcd.setCursor(0, 0);
-    lcd.print("Did not find ");
+    lcd.print("Sensor not found");
     lcd.setCursor(0, 1);
-    lcd.print("fingerprint sensor :(");
-    while (1);
-  } */
+    lcd.print("Check wiring");
+    while (true) { delay(100); }
+  }
+
+ 
   
 }
 
@@ -375,6 +375,7 @@ uint8_t getFingerprintEnroll() {
     lcd.print("Unknown error");
     return p;
   }   
+  return FINGERPRINT_OK;
 }
 
 
@@ -460,6 +461,7 @@ uint8_t getFingerprintID() {
   // found a match!
     lcd.clear();
     lcd.print("Found ID #"); lcd.print(finger.fingerID);     
+  return FINGERPRINT_OK;
 }
 
 uint8_t deleteFingerprint(uint8_t id) {
@@ -482,5 +484,6 @@ uint8_t deleteFingerprint(uint8_t id) {
     Serial.print("Unknown error: 0x"); Serial.println(p, HEX);
     return p;
   }   
+  return FINGERPRINT_OK;
 }
 
