@@ -41,10 +41,6 @@ Electronics and Communication Engineering undergraduate interested in the inters
 | Project | What it demonstrates | Technologies |
 |---|---|---|
 | [ULTRON AI Desktop Assistant — review in progress](projects/ultron-ai/) | Desktop-assistant architecture, voice, automation, developer-agent workflows, and local memory; source is undergoing licensing and security review before release | Python · Gemini · PyQt · FastAPI · Playwright |
-
-
-| Project | What it demonstrates | Technologies |
-|---|---|---|
 | [Railway Reservation System](projects/railway-reservation/) | Desktop application, relational persistence, authentication, and transactional booking workflows | Python · Tkinter · MySQL |
 | [Desert Rider: Extreme](projects/desert-rider/) | 2D game loop, input handling, collision logic, scoring, and persistent records | Python · Pygame |
 | [Munich Interactive Map](projects/munich-interactive-map/) | Interactive geospatial visualisation, markers, clustering, and map controls | Python · Folium · Leaflet |
