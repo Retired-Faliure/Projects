@@ -1,116 +1,107 @@
 <!--
-  Profile portfolio for @Retired-Faliure
-  Theme: dark engineering / electric blue
+  @Retired-Faliure | Dark engineering portfolio
+  Visual system: deep navy, electric blue, restrained cyan
 -->
 
 <div align="center">
 
 # ANIRUDDHA MONDAL
 
-### Software • Electronics • Embedded Systems
+### SOFTWARE ENGINEERING · EMBEDDED SYSTEMS · ELECTRONICS
 
-**I build, experiment, and learn at the intersection of software and electronics.**
+Building practical software and hardware projects while strengthening the engineering fundamentals behind them.
+
+<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Retired--Faliure-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/Retired-Faliure)
-[![Profile views](https://komarev.com/ghpvc/?username=Retired-Faliure&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS)](https://github.com/Retired-Faliure)
+[![Repositories](https://img.shields.io/badge/Portfolio-Projects-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/Retired-Faliure?tab=repositories)
 
 </div>
 
 ---
 
-## About
+## Engineering profile
 
-I'm an Electronics and Communication Engineering undergraduate interested in the way software interacts with the physical world. I enjoy learning fundamentals, solving programming problems, and turning ideas into practical builds.
+Electronics and Communication Engineering undergraduate interested in the intersection of software, intelligent systems, and physical computing.
 
-- 🎓 BTech — Electronics and Communication Engineering
-- 💻 Programming with **C** and **Python**
-- 🧩 Practising **Data Structures & Algorithms**
-- 🔌 Exploring **Arduino, ESP32, sensors, and embedded systems**
-- 🗄️ Learning **SQL and database concepts**
-- 🎮 Exploring **Pygame and Godot**
-- 🌌 Curious about space science, computing, and engineering
+- **Programming:** Python and C
+- **Embedded development:** Arduino, ESP32, sensors, displays, and microcontroller projects
+- **Problem solving:** Data Structures and Algorithms
+- **Databases:** SQL and MySQL
+- **Application development:** Python desktop applications and automation
+- **Game development:** Pygame; learning Godot with GDScript
+- **Engineering interests:** Semiconductor devices, circuits, embedded systems, IoT, and space science
 
-> **Approach:** Learn the fundamentals. Build something real. Test, debug, improve, repeat.
+> Learn the fundamentals. Build something real. Test it. Understand the failure. Improve the design.
+
+## Featured engineering work
+
+### Software and applications
+
+| Project | What it demonstrates | Technologies |
+|---|---|---|
+| [Railway Reservation System](projects/railway-reservation/) | Desktop application, relational persistence, authentication, and transactional booking workflows | Python · Tkinter · MySQL |
+| [Desert Rider: Extreme](projects/desert-rider/) | 2D game loop, input handling, collision logic, scoring, and persistent records | Python · Pygame |
+| [Munich Interactive Map](projects/munich-interactive-map/) | Interactive geospatial visualisation, markers, clustering, and map controls | Python · Folium · Leaflet |
+
+### Embedded systems and electronics
+
+| Collection | Highlights | Technologies |
+|---|---|---|
+| [Arduino and ESP32 projects](projects/arduino/) | TFT calculator, ultrasonic radar, voice assistant, displays, sensor-controlled systems, and more | Arduino · ESP32 · C/C++ · Python |
+| [Advanced Arduino collection](projects/arduino/advanced/) | Mecanum rover, sensor glove, smart scale, fingerprint attendance, RFID access, solar tracker, parking demonstrator, and robotics | ESP32 · Arduino · MPU6050 · HX711 · INA219 · GSM |
+
+The embedded project folders include wiring references and staged hardware-testing checklists. Treat these as build guides: hardware behaviour still needs to be verified on the actual components and wiring.
 
 ## Technical toolkit
 
-| Area | Tools and technologies |
+| Domain | Current tools and technologies |
 |---|---|
-| Programming | C, Python |
-| Problem solving | Data Structures & Algorithms |
-| Databases | SQL, MySQL |
-| Embedded systems | Arduino, ESP32, sensors |
-| Game development | Pygame, Godot (learning) |
-| Developer tools | Git, GitHub, VS Code |
+| Languages | Python · C · C++ (embedded) |
+| Embedded | Arduino · ESP32 · GPIO · UART · I²C · PWM · sensors |
+| Python ecosystem | Pygame · Tkinter · Folium · automation libraries |
+| Databases | SQL · MySQL |
+| Development | Git · GitHub · VS Code · Windows · Linux fundamentals |
+| Learning | DSA · electronics · semiconductor devices · Godot/GDScript |
 
-## Projects and experiments
+## Current engineering focus
 
-### 🗺️ [Munich Interactive Map](https://github.com/Retired-Faliure/Retired_Faliure/tree/main/projects/munich-interactive-map)
-An interactive Python map of Munich built with Folium, featuring landmark markers, marker clustering, switchable basemaps, fullscreen viewing, and distance measurement.
+- Writing maintainable Python applications with clear module boundaries, configuration, and tests
+- Strengthening C fundamentals, memory concepts, pointers, structures, and problem solving
+- Practising DSA with attention to complexity, edge cases, and implementation quality
+- Developing embedded systems with reliable power, signal, and sensor interfaces
+- Learning electronic devices, circuits, and semiconductor fundamentals
+- Improving software documentation, testing, version control, and release workflows
 
-**Stack:** Python • Folium • OpenStreetMap • Leaflet
+## Repository map
 
-### 🎙️ Diya — Python voice assistant
-A desktop voice-assistant project exploring speech input, spoken responses, and assistant-style interactions.
+The [project index](PROJECTS.md) is the central directory for the work in this portfolio.
 
-### 🏍️ [Desert Rider: Extreme](https://github.com/Retired-Faliure/Retired_Faliure/tree/main/projects/desert-rider)
-A 2D Pygame motorcycle dodging game with traffic, obstacles, near-miss scoring, sound effects, pause/restart states, and local high-score saving.
+- [Software projects](projects/)
+- [Arduino and ESP32 portfolio](projects/arduino/)
+- [Advanced embedded projects](projects/arduino/advanced/)
 
-**Stack:** Python • Pygame
+## Engineering principles
 
-### 🚆 [Railway Reservation System](https://github.com/Retired-Faliure/Retired_Faliure/tree/main/projects/railway-reservation)
-A desktop reservation-system prototype with a ttkbootstrap GUI, MySQL persistence, PBKDF2 password hashing, train browsing, transactional booking, cancellation, and admin model management.
-
-**Stack:** Python • Tkinter • ttkbootstrap • MySQL
-
-### 🤖 Sensor-based robotics rover
-An electronics project exploring microcontrollers, sensors, and hardware-software interaction using Arduino and ESP32.
-
-### 🧠 Programming and DSA practice
-A growing collection of C and Python exercises focused on core programming, algorithms, edge cases, and problem-solving.
-
-### 🔧 [Arduino & Embedded Systems Portfolio](https://github.com/Retired-Faliure/Retired_Faliure/tree/main/projects/arduino)
-A collection of nine Arduino Uno and ESP32 projects, including an ultrasonic radar, Arduino–laptop voice assistant, TFT touchscreen calculator, animated display, image transfer, sensor-controlled lights and LED experiments.
-
-**Stack:** Arduino • ESP32 • C/C++ • Python • Sensors • TFT displays
-
-
-### ⚙️ [Advanced Arduino Project Collection](https://github.com/Retired-Faliure/Retired_Faliure/tree/main/projects/arduino/advanced)
-Ten additional embedded builds curated from a large Arduino archive: an ESP32 gesture-controlled mecanum rover, wireless sensor glove, HX711 smart scale with InfluxDB, fingerprint attendance and RFID access-control demos, dual-axis solar tracker, smart parking demonstrator, visitor counter, follow-me robot, and GSM relay controller.
-
-**Stack:** Arduino • ESP32 • C/C++ • Python • MPU6050 • HX711 • INA219 • Sensors • GSM
-
-## Currently learning
-
-- **C:** pointers, structures, memory, and writing reliable programs
-- **Python:** deeper language features, project structure, and problem-solving
-- **DSA:** arrays, strings, searching, sorting, recursion, and complexity analysis
-- **ECE:** electronic devices, circuits, and semiconductor fundamentals
-- **Embedded systems:** microcontrollers, sensors, and IoT concepts
-- **Databases:** SQL, relational modelling, and query writing
-- **Game development:** Pygame fundamentals and Godot with GDScript
+- **Readable over clever:** clear names, small modules, and understandable control flow.
+- **Security by default:** no committed API keys, passwords, private certificates, or personal device identifiers.
+- **Test what matters:** distinguish static checks, automated tests, simulation, and physical hardware validation.
+- **Document reality:** list actual requirements, known limitations, setup steps, and verification status.
+- **Iterate deliberately:** preserve working behaviour while improving reliability and maintainability.
 
 ## GitHub activity
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Retired-Faliure&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&icon_color=60A5FA)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Retired-Faliure&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1)
-
-![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=Retired-Faliure&bg_color=0B1220&color=CBD5E1&line=38BDF8&point=60A5FA&area=true&hide_border=true)
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Retired-Faliure&bg_color=0B1220&color=CBD5E1&line=38BDF8&point=60A5FA&area=true&hide_border=true)
 
 </div>
-
-## Find me
-
-- GitHub: [@Retired-Faliure](https://github.com/Retired-Faliure)
 
 <div align="center">
 
 ---
 
-### BUILD • EXPLORE • ENGINEER
+### BUILD · EXPLORE · ENGINEER
 
 *Curiosity starts the process. Consistent work makes it real.*
 
