@@ -76,7 +76,7 @@ The embedded project folders include wiring references and staged hardware-testi
 
 ## Repository map
 
-The [project index](PROJECTS.md) is the central directory for the work in this portfolio.
+The [project index](PROJECTS.md) is the central directory for the work in this portfolio. The [GitHub Projects workflow guide](GITHUB_PROJECTS_GUIDE.md) explains how to track issues, milestones, and releases.
 
 - [Software projects](projects/)
 - [Arduino and ESP32 portfolio](projects/arduino/)
