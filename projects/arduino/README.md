@@ -39,6 +39,7 @@ Ten additional projects curated from the larger uploaded collection. Each projec
 | [Wireless Sign-Language Glove Prototype](advanced/wireless-sign-language-glove/) | Arduino Mega | Flex sensors, FSRs, threshold-based gesture vocabulary, Bluetooth serial |
 | [Smart Weighing Scale](advanced/smart-weighing-scale/) | Uno + HX711 + Python | Load-cell measurement, stable sample detection, InfluxDB logging |
 | [Fingerprint Attendance Terminal](advanced/fingerprint-attendance/) | Arduino Uno | Fingerprint enrollment/lookup, LCD menu, EEPROM ID tracking |
+| [RFID Access-Control Demonstrator](advanced/rfid-access-control/) | Arduino Uno | UID allowlist, LCD, indicators, timed relay output |
 | [Dual-Axis Solar Tracker](advanced/dual-axis-solar-tracker/) | Arduino Uno | Four-LDR tracking, dual servos, INA219 current measurement |
 | [Six-Slot Smart Parking Demonstrator](advanced/six-slot-smart-parking/) | Arduino Uno | Six occupancy sensors, LCD status, timed servo barrier |
 | [Bidirectional Visitor Counter](advanced/bidirectional-visitor-counter/) | Arduino Uno | Two-sensor direction detection and seven-segment count |
