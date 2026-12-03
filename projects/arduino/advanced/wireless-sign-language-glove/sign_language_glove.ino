@@ -1,110 +1,67 @@
-/*
- * Version 3.2
- * This project is specially design from scatch
- * for simple sign language translator as requested. 
- * Adapted from the supplied project source.
- * This is a limited, threshold-based prototype, not a general sign-language translator.
-*/
-#include <SoftwareSerial.h> 
-SoftwareSerial MyBlue(2, 3); // Bluetooth RX and TX 
+#include <SoftwareSerial.h>
 
-const int f1 = A0; //pin A0 to read analog input
-const int f2 = A1;
-const int f3 = A3;
-const int p1 = A5;
-const int p2 = A7;
-int flex1; //save analog flex
-int flex2;
-int flex3;
-String temp;  
-int fsr1;
-int fsr2;
-int sensitvity = 0; // can be adjusted in order to match the pre-set default
- 
-void setup(){
-  pinMode(f1, INPUT);
-  pinMode(f2, INPUT);
-  pinMode(f3, INPUT);
-  pinMode(p1, INPUT);
-  pinMode(p2, INPUT);
-  Serial.begin(9600); //Begin serial communication
-  MyBlue.begin(9600); //For bluetooth
+// Configurable sensor-glove demonstration. Tune thresholds for your own sensors.
+SoftwareSerial Bluetooth(2, 3); // Arduino RX, TX -> module TX, RX (use a divider on module RX if required)
+const byte FLEX_PINS[3] = {A0, A1, A3};
+const byte FSR_PINS[2] = {A5, A7}; // A7 requires an Arduino Mega 2560
+const int FLEX_BEND_THRESHOLD[3] = {300, 300, 300};
+const int FSR_PRESS_THRESHOLD[2] = {400, 400};
+const unsigned long SAMPLE_INTERVAL_MS = 100;
+
+unsigned long lastSampleAt = 0;
+uint8_t lastSentPattern = 0xFF;
+
+uint8_t readPattern(int readings[5]) {
+  uint8_t pattern = 0;
+  for (byte i = 0; i < 3; ++i) {
+    readings[i] = analogRead(FLEX_PINS[i]);
+    if (readings[i] > FLEX_BEND_THRESHOLD[i]) pattern |= (1U << i);
+  }
+  for (byte i = 0; i < 2; ++i) {
+    readings[i + 3] = analogRead(FSR_PINS[i]);
+    if (readings[i + 3] > FSR_PRESS_THRESHOLD[i]) pattern |= (1U << (i + 3));
+  }
+  return pattern;
 }
 
-void translate(const String &words)
-{
-  static String lastWord;
-  if (words != lastWord)
-  {
-    MyBlue.println(words);
-    lastWord = words;
+const char *wordForPattern(uint8_t pattern) {
+  // Example mappings only. Calibrate your own hand positions and edit these cases.
+  switch (pattern) {
+    case 0b00001: return "HELP";
+    case 0b00010: return "WATER";
+    case 0b00100: return "FOOD";
+    case 0b01000: return "DOCTOR";
+    case 0b10000: return "EMERGENCY";
+    default: return nullptr;
   }
 }
 
-void serialprint(){
-  flex1 = analogRead(f1)+ sensitvity;  //Read and save analog value from Flex sensor
-  flex2 = analogRead(f2) + sensitvity;
-  flex3 = analogRead(f3) + sensitvity;
-  fsr1 = analogRead(p1) + sensitvity; //Read and save analog value from FSR sensor
-  fsr2 = analogRead(p2) + sensitvity;
-  
-  Serial.print("F1:  "); //Print flex sensor value
-  Serial.print(flex1);
-  Serial.print("  ");
-  Serial.print("F2:  ");
-  Serial.print(flex2);
-  Serial.print("  ");
-  Serial.print("F3:  ");
-  Serial.print(flex3);
-  Serial.print("  ");
-  Serial.print("P1:  ");
-  Serial.print(fsr1);
-  Serial.print("  ");
-  Serial.print("P2:  ");
-  Serial.print(fsr2);
-  Serial.print("\n");
+void setup() {
+  Serial.begin(9600);
+  Bluetooth.begin(9600);
+  for (byte pin : FLEX_PINS) pinMode(pin, INPUT);
+  for (byte pin : FSR_PINS) pinMode(pin, INPUT);
+  Serial.println("Glove ready. Tune threshold arrays for your sensors.");
 }
 
+void loop() {
+  if (millis() - lastSampleAt < SAMPLE_INTERVAL_MS) return;
+  lastSampleAt = millis();
 
-void loop(){
-  serialprint();
-  
-  if((flex1 > 298 && flex1 < 340) && (flex2 < 175 && flex2 > 130) && (flex3 < 206 && flex3 > 100) && (fsr1 < 400) && (fsr2 < 400)){
-    translate("Help");
-    Serial.println("Help");
+  int readings[5];
+  const uint8_t pattern = readPattern(readings);
+  Serial.print("F1:"); Serial.print(readings[0]);
+  Serial.print(" F2:"); Serial.print(readings[1]);
+  Serial.print(" F3:"); Serial.print(readings[2]);
+  Serial.print(" P1:"); Serial.print(readings[3]);
+  Serial.print(" P2:"); Serial.print(readings[4]);
+  Serial.print(" pattern:"); Serial.println(pattern, BIN);
+
+  const char *word = wordForPattern(pattern);
+  if (word != nullptr && pattern != lastSentPattern) {
+    Bluetooth.println(word);
+    Serial.print("Recognized example gesture: ");
+    Serial.println(word);
   }
-  if((flex1 > 278 && flex1 < 318) && (flex2 > 168 && flex2 < 208) && (flex3 > 140 && flex3 < 189) && (fsr1 < 400) && (fsr2 > 400)){
-    translate("Medicine");
-    Serial.println("Medicine");
-  }
-  if((flex1 > 278 && flex1 < 318) && (flex2 > 170 && flex2 < 210) && (flex3 > 186 && flex3 < 226) && (fsr1 < 400) && (fsr2 > 400)){
-    translate("Doctor");
-    Serial.println("Doctor");
-  }
-  if((flex1 > 238 && flex1 < 278) && (flex2 > 120 && flex2 < 160) && (flex3 > 104 && flex3 < 144) && (fsr1 > 400) && (fsr2 < 400)){
-    translate("Bathroom");
-    Serial.println("Bathroom");
-  }
-  if((flex1 > 207 && flex1 < 247) && (flex2 > 111 && flex2 < 151) && (flex3 > 88 && flex3 < 128) && (fsr1 < 400) && (fsr2 > 400)){
-    translate("Emergency");
-    Serial.println("Emergency");
-  }
-  if((flex1 > 278 && flex1 < 318) && (flex2 > 143 && flex2 < 183) && (flex3 > 109 && flex3 < 149) && (fsr1 > 400) && (fsr2 > 400)){
-    translate("Eat");
-    Serial.println("Eat");
-  }
-  if((flex1 > 278 && flex1 < 318) && (flex2 > 122 && flex2 < 162) && (flex3 > 123 && flex3 < 163) && (fsr1 < 400) && (fsr2 > 400)){
-    translate("Dizzy");
-    Serial.println("Dizzy");
-  }
-  if((flex1 > 98 && flex1 < 238) && (flex2 > 170 && flex2 < 210) && (flex3 > 186 && flex3 < 226) && (fsr1 > 400) && (fsr2 < 400)){
-    translate("Water");
-    Serial.println("Water");
-  }
-  if((flex1 > 278 && flex1 < 318) && (flex2 > 105 && flex2 < 145) && (flex3 > 83 && flex3 < 123) && (fsr1 < 400) && (fsr2 < 400)){
-    translate("Hungry");
-    Serial.println("Hungry");
-  }
-  delay(100);
+  lastSentPattern = pattern;
 }
-
