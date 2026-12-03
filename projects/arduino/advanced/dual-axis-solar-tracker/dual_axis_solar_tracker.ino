@@ -100,9 +100,9 @@ void loop() {
   // --- Display on LCD ---
   lcd.clear();
   lcd.setCursor(0, 0);
-  lcd.print("Panel current:");
+  lcd.print("I:");
   lcd.print(panelCurrent, 2);
-  lcd.print("A   ");
+  lcd.print(" A       ");
 
   lcd.setCursor(0, 1);
   lcd.print("H:");
