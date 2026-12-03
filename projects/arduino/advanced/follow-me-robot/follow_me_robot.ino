@@ -47,7 +47,9 @@ void loop(){
 unsigned int distance = read_cm();
 
 int Right_Value = digitalRead(RIGHT);
-int Left_Value  = digitalRead(LEFT);\n\nif (distance == 0) { stop(); delay(50); return; }
+int Left_Value  = digitalRead(LEFT);
+
+if (distance == 0) { stop(); delay(50); return; }
 
 Serial.print("R= ");
 Serial.print(Right_Value);
@@ -72,7 +74,8 @@ long read_cm(){
   digitalWrite(trigpin, HIGH);
   delayMicroseconds(10);
   time = pulseIn(echopin, HIGH, 25000UL);
-  if (time == 0) return 0; // No echo: treat as unknown, not a nearby target.\n  return time / 29 / 2;
+  if (time == 0) return 0; // No echo: treat as unknown, not a nearby target.
+  return time / 29 / 2;
 }
 
 void forword(){// turn it on going forward
