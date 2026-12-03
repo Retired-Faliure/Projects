@@ -25,7 +25,7 @@ flowchart LR
 | Arduino TX D3 → Bluetooth RXD | D3 through a suitable voltage divider |
 | All grounds | GND |
 
-Each flex sensor and FSR needs its own voltage-divider circuit. A typical starting arrangement is sensor from +5 V to analog node, and a 10 kΩ resistor from analog node to GND; confirm the sensor's resistance range and adjust the resistor for useful ADC swing. Do not connect a bare resistive sensor directly between an analog pin and a supply without a divider.
+Each flex sensor and FSR needs its own voltage-divider circuit. Start with a resistor in the 10 kΩ range and adjust after measuring the actual sensor's resistance range. The sketch currently treats a reading ABOVE the threshold as active. Check the ADC value in both relaxed and activated states: if bending or pressing makes the value fall, either reverse that sensor's divider orientation or invert the corresponding comparison in the sketch. Flex sensors and FSRs can have different response directions, so verify each one independently. Never connect a bare resistive sensor directly between an analog pin and a supply without a divider.
 
 ## Power notes
 - Use a regulated supply suitable for the Mega and Bluetooth module.
