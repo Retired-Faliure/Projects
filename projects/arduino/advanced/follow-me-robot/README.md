@@ -28,3 +28,7 @@ This is a small educational robot, not a human-following or safety-rated autonom
 
 ## Verification
 Source reviewed; no motor shield or chassis test has been performed.
+
+## Hardware guide
+
+See [Wiring diagrams and hardware test plan](WIRING_AND_TESTING.md) before connecting components.
