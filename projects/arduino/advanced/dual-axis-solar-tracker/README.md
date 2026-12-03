@@ -26,3 +26,7 @@ The supplied sketch measures current with INA219. The original voltage-divider i
 
 ## Verification
 Source reviewed. Servo direction, LDR polarity, INA219 wiring, and mechanical travel require bench testing.
+
+## Hardware guide
+
+See [Wiring diagrams and hardware test plan](WIRING_AND_TESTING.md) before connecting components.
