@@ -2,53 +2,57 @@
 
 <badge-placeholder/>
 
-**Status: source audit in progress — not yet a public release.**
+**Status: engineering baseline published — runtime validation and release hardening remain in progress.**
 
-ULTRON is a desktop-assistant project archive supplied for review. The archive contains a Gemini-powered assistant, voice input/output, desktop and browser automation, a developer-agent workflow, local memory, system monitoring, and a remote dashboard.
+ULTRON is a Gemini-powered desktop assistant with voice interaction, desktop and browser automation, a developer-agent workflow, local memory, system monitoring, and an optional web dashboard.
 
-This folder is the portfolio's review record. The original source has not been copied into this repository because its upstream licensing and several security-critical components need to be resolved first.
+## Dedicated repository
 
-## Current review scope
+The source baseline and ongoing engineering work now live in the standalone repository:
 
-- Application architecture and startup lifecycle
-- LLM integration and tool execution
-- Voice capture, wake-word behaviour, and speech output
-- Desktop automation and file operations
-- Browser automation and browser-profile isolation
-- Developer-agent code generation and execution
-- Memory storage and configuration handling
-- Remote dashboard authentication, transport security, uploads, and network exposure
-- Dependency management, setup scripts, tests, and release packaging
+**[Retired-Faliure/Ultron-AI](https://github.com/Retired-Faliure/Ultron-AI)**
 
-## Release gates
+Useful entry points:
+- [Project README](https://github.com/Retired-Faliure/Ultron-AI/blob/main/README.md)
+- [Security policy](https://github.com/Retired-Faliure/Ultron-AI/blob/main/SECURITY.md)
+- [Security hardening record](https://github.com/Retired-Faliure/Ultron-AI/blob/main/docs/SECURITY_HARDENING.md)
+- [Privacy notes](https://github.com/Retired-Faliure/Ultron-AI/blob/main/docs/PRIVACY.md)
+- [Architecture overview](https://github.com/Retired-Faliure/Ultron-AI/blob/main/docs/ARCHITECTURE.md)
+- [Engineering roadmap](https://github.com/Retired-Faliure/Ultron-AI/blob/main/docs/ROADMAP.md)
 
-ULTRON will not be presented as a production-ready or safe-to-run application until the following are complete:
+## Work completed in the published baseline
 
-1. Confirm redistribution rights and add the correct license and attribution.
-2. Remove private keys, certificates, credentials, personal data, and machine-specific identifiers from tracked files.
-3. Replace the remote dashboard's current network/authentication design with a secure-by-default implementation.
-4. Put generated-code execution behind an explicit, isolated execution boundary.
-5. Use isolated browser profiles by default; never silently attach to a user's personal browser session.
-6. Add explicit approval for destructive or high-impact computer actions.
-7. Make setup deterministic, reproducible, and non-destructive.
-8. Add automated tests, static checks, and documented manual verification.
-9. Verify installation and runtime behaviour on supported platforms.
+- Imported the 40 text source modules/assets from the supplied archive.
+- Replaced the setup downloader with a local virtual-environment setup flow.
+- Excluded the archive's private TLS keys/certificates and local secrets from Git.
+- Changed browser automation to use ULTRON-owned profiles instead of personal browser profiles.
+- Removed the process-wide subprocess monkey patch.
+- Made the dashboard localhost-only by default; LAN binding requires explicit opt-in and TLS.
+- Removed automatic firewall modifications.
+- Added pairing attempt throttling and eight-character one-time codes.
+- Added explicit confirmation for destructive and overwrite file operations.
+- Disabled generated-code execution and package installation by default; added project-path traversal checks.
+- Added CI for Python compilation and regression tests.
 
-## Source provenance
+The archive's original HTML dashboard pages were not faithfully preserved by Dropbox's text extraction, so the repository now contains a smaller replacement command interface rather than claiming to have restored the original visual dashboard.
 
-The supplied archive contains setup references to the upstream project [morphhyyy-cpu/ultronmain](https://github.com/morphhyyy-cpu/ultronmain). The upstream repository page did not expose a license file when reviewed. Do not redistribute or publish its source as a derivative until the owner grants permission or an applicable license is identified.
-
-## Verification status
+## Current verification
 
 | Check | Status |
 |---|---|
-| Archive inventory | Complete: 55 project files identified |
-| Initial source/security review | In progress |
-| License / redistribution permission | Awaiting confirmation |
-| Private-key and credential cleanup | Not started |
-| Refactor and bug fixes | Not started |
-| Automated test suite | Not available / not run |
-| Windows runtime verification | Not run |
-| Public release | Blocked |
+| Source import and repository hygiene | Complete |
+| Private-key exclusion | Complete |
+| Initial security hardening | Complete |
+| Python compilation in GitHub Actions | Passed |
+| Regression tests in GitHub Actions | Passed |
+| Windows GUI/audio/browser integration | Not yet tested |
+| LAN dashboard security review | Incomplete |
+| Full test coverage and dependency lock | In progress |
+| License and final author attribution | Still to be documented with the original author |
+| Production release | Not ready |
 
-This status is deliberately conservative: source inspection is not the same as a successful runtime test.
+A passing compile and small unit-test suite do not establish that the desktop application works on every machine or that the dashboard is production-secure.
+
+## Release policy
+
+Do not enable LAN dashboard access or autonomous code execution for everyday use until the remaining security work and manual integration tests are complete. See the dedicated repository's [security hardening checklist](https://github.com/Retired-Faliure/Ultron-AI/blob/main/docs/SECURITY_HARDENING.md).
