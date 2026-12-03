@@ -129,20 +129,18 @@ void showDelmenu()
 
 int getkey()
 {
-  if( digitalRead(buttonPin8)){
-    while( digitalRead(buttonPin8));
-    return 1;  
-  }else if(digitalRead(buttonPin9)){
-    while( digitalRead(buttonPin9));
-    return 2;
-  }else if(digitalRead(buttonPin10)){
-    while( digitalRead(buttonPin10));
-    return 3;
-  }else if(digitalRead(buttonPin11)){
-    while( digitalRead(buttonPin11));
-    return 4;
-  }else{return 0;}  
-} 
+  const byte pins[4] = {buttonPin8, buttonPin9, buttonPin10, buttonPin11};
+  for (byte i = 0; i < 4; ++i) {
+    if (digitalRead(pins[i]) == LOW) {
+      delay(25); // debounce
+      if (digitalRead(pins[i]) == LOW) {
+        while (digitalRead(pins[i]) == LOW) delay(1);
+        return i + 1;
+      }
+    }
+  }
+  return 0;
+}
 
 int getid(){
   for(id = 1 ;id <=160;id++)
