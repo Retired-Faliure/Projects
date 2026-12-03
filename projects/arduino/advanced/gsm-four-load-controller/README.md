@@ -20,3 +20,7 @@ SIM800L modules can draw high current bursts and usually require a dedicated sup
 
 ## Verification
 Source reviewed and the original hard-coded phone number removed. GSM network registration, SMS parsing, EEPROM behaviour, and relay polarity require hardware testing.
+
+## Hardware guide
+
+See [Wiring diagrams and hardware test plan](WIRING_AND_TESTING.md) before connecting components.
