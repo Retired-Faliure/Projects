@@ -10,6 +10,12 @@ A navigable directory of the software, embedded systems, and engineering work in
 | [Desert Rider: Extreme](projects/desert-rider/) | 2D motorcycle dodging game with traffic, obstacles, scoring, and persistent best score | Python, Pygame |
 | [Munich Interactive Map](projects/munich-interactive-map/) | Interactive map with landmark markers, clustering, basemap switching, and distance measurement | Python, Folium |
 
+## AI and assistant systems
+
+| Project | Status |
+|---|---|
+| [ULTRON AI Desktop Assistant](projects/ultron-ai/) | Initial security/engineering review published; source release is blocked pending redistribution rights and remediation of release-blocking findings |
+
 ## Embedded systems
 
 | Collection | Description |
