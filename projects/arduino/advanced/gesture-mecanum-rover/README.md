@@ -28,3 +28,7 @@ A two-board ESP32 rover controlled by hand tilt. The transmitter reads an MPU605
 
 ## Verification
 Source reviewed and documented. No ESP32 compilation or physical rover test has been performed in this session.
+
+## Hardware guide
+
+See [Wiring diagrams and hardware test plan](WIRING_AND_TESTING.md) before connecting components.
