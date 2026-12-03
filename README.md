@@ -1,86 +1,96 @@
-# 👋 Hello, World! I'm Aniruddha
+<!--
+  Profile portfolio for @Retired-Faliure
+  Theme: dark engineering / electric blue
+-->
 
-### 💻 Software Developer | Electronics Engineering Student | Technology Enthusiast
+<div align="center">
 
-I am a BTech Electronics and Communication Engineering student passionate about building things at the intersection of **software, electronics and innovation**.
+# ANIRUDDHA MONDAL
 
-I enjoy solving problems, exploring new technologies and turning ideas into practical projects.
+### Software • Electronics • Embedded Systems
 
----
+**I build, experiment, and learn at the intersection of software and electronics.**
 
-## 🚀 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-Retired--Faliure-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/Retired-Faliure)
+[![Profile views](https://komarev.com/ghpvc/?username=Retired-Faliure&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS)](https://github.com/Retired-Faliure)
 
-- 🎓 Pursuing BTech in Electronics and Communication Engineering.
-- 💻 Learning C, Python and Data Structures & Algorithms.
-- 🔌 Exploring Embedded Systems, Arduino and ESP32.
-- 🗄️ Working with SQL and database technologies.
-- 🎮 Exploring game development with Python and Godot.
-- 🧠 Believe in continuous learning and practical problem-solving.
-
-## 🛠️ Technologies & Tools
-
-**Programming Languages**
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Electronics & Embedded Systems**
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-
-**Development Tools**
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+</div>
 
 ---
 
-## 🔭 Featured Projects
+## About
 
-| Project | Description | Technology |
-|---|---|---|
-| Diya Voice Assistant | Personal voice assistant project | Python |
-| Bike Racing Game | 2D racing game | Python, Pygame |
-| Autonomous Rover | Robotics and sensor-based project | Arduino, ESP32 |
-| DSA Practice | Programming and problem-solving exercises | C, Python |
+I'm an Electronics and Communication Engineering undergraduate interested in the way software interacts with the physical world. I enjoy learning fundamentals, solving programming problems, and turning ideas into practical builds.
 
+- 🎓 BTech — Electronics and Communication Engineering
+- 💻 Programming with **C** and **Python**
+- 🧩 Practising **Data Structures & Algorithms**
+- 🔌 Exploring **Arduino, ESP32, sensors, and embedded systems**
+- 🗄️ Learning **SQL and database concepts**
+- 🎮 Exploring **Pygame and Godot**
+- 🌌 Curious about space science, computing, and engineering
 
+> **Approach:** Learn the fundamentals. Build something real. Test, debug, improve, repeat.
+
+## Technical toolkit
+
+| Area | Tools and technologies |
+|---|---|
+| Programming | C, Python |
+| Problem solving | Data Structures & Algorithms |
+| Databases | SQL, MySQL |
+| Embedded systems | Arduino, ESP32, sensors |
+| Game development | Pygame, Godot (learning) |
+| Developer tools | Git, GitHub, VS Code |
+
+## Projects and experiments
+
+These are current or recent build areas. I'll link each project repository here as its code and documentation are published.
+
+### 🎙️ Diya — Python voice assistant
+A desktop voice-assistant project exploring speech input, spoken responses, and assistant-style interactions.
+
+### 🏍️ 2D bike racing game
+A Pygame project focused on game loops, rendering, input handling, collision logic, menus, and scoring.
+
+### 🤖 Sensor-based robotics rover
+An electronics project exploring microcontrollers, sensors, and hardware-software interaction using Arduino and ESP32.
+
+### 🧠 Programming and DSA practice
+A growing collection of C and Python exercises focused on core programming, algorithms, edge cases, and problem-solving.
+
+## Currently learning
+
+- **C:** pointers, structures, memory, and writing reliable programs
+- **Python:** deeper language features, project structure, and problem-solving
+- **DSA:** arrays, strings, searching, sorting, recursion, and complexity analysis
+- **ECE:** electronic devices, circuits, and semiconductor fundamentals
+- **Embedded systems:** microcontrollers, sensors, and IoT concepts
+- **Databases:** SQL, relational modelling, and query writing
+- **Game development:** Pygame fundamentals and Godot with GDScript
+
+## GitHub activity
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Retired-Faliure&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&icon_color=60A5FA)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Retired-Faliure&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1)
+
+![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=Retired-Faliure&bg_color=0B1220&color=CBD5E1&line=38BDF8&point=60A5FA&area=true&hide_border=true)
+
+</div>
+
+## Find me
+
+- GitHub: [@Retired-Faliure](https://github.com/Retired-Faliure)
+
+<div align="center">
 
 ---
 
-## 📚 Currently Learning
+### BUILD • EXPLORE • ENGINEER
 
-- Data Structures and Algorithms
-- Advanced C and Python
-- Embedded Systems and IoT
-- Database Management Systems
-- Game Development with Godot
+*Curiosity starts the process. Consistent work makes it real.*
 
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Retired-Faliure&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Retired-Faliure&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Retired-Faliure&theme=tokyonight&hide_border=true)
-
----
-
-## 📈 Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Retired-Faliure&theme=tokyo-night&hide_border=true)
-
----
-
-## 🤝 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Retired-Faliure)
-
----
-
-*Building. Breaking. Learning. Repeating.* 🚀
+</div>
