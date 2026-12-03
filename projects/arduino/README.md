@@ -51,3 +51,5 @@ Ten additional projects curated from the larger uploaded collection. Each projec
 - Personal phone numbers and the original receiver ESP32 MAC address were removed or replaced with configuration placeholders.
 - Project documentation records required libraries, wiring assumptions, limitations, and verification status.
 - Source-level review is not the same as compiling or testing on hardware. Each build still needs a board-specific upload and bench test.
+
+For the ten advanced projects, each project folder includes a dedicated `WIRING_AND_TESTING.md` with a Mermaid wiring overview, pin map, power notes and staged hardware checklist.
