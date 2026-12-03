@@ -45,7 +45,6 @@ Ten additional projects curated from the larger uploaded collection. Each projec
 | [Bidirectional Visitor Counter](advanced/bidirectional-visitor-counter/) | Arduino Uno | Two-sensor direction detection and seven-segment count |
 | [Follow-Me Robot](advanced/follow-me-robot/) | Arduino Uno | IR sensing, ultrasonic range checks, four-motor drive |
 | [GSM Four-Load Controller](advanced/gsm-four-load-controller/) | Arduino Uno + GSM | SMS-controlled relay channels, authorized sender check, EEPROM state |
-| [Advanced Project Sources](advanced/) | Mixed | Source code and project-specific wiring/setup notes |
 
 ### Curated collection notes
 - Ten distinct projects were selected from the uploaded archive; duplicate radar examples and simple single-component exercises were not repeated.
