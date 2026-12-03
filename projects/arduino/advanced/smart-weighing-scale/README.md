@@ -36,3 +36,7 @@ On Linux, use a serial port such as `/dev/ttyACM0`. The logger accepts only `W,<
 
 ## Verification
 The Arduino and Python sources have been reviewed. Calibration, serial-port selection, InfluxDB connectivity, and physical weighing accuracy must be tested on the target hardware.
+
+## Hardware guide
+
+See [Wiring diagrams and hardware test plan](WIRING_AND_TESTING.md) before connecting components.
