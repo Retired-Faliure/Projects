@@ -27,3 +27,7 @@ This is a fixed-threshold educational prototype for a small set of predefined wo
 
 ## Verification
 Source reviewed. Thresholds require calibration on the actual glove; no physical test has been performed.
+
+## Hardware guide
+
+See [Wiring diagrams and hardware test plan](WIRING_AND_TESTING.md) before connecting components.
