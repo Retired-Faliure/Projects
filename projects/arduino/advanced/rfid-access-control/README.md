@@ -23,3 +23,7 @@ This is a classroom demonstrator, not a certified lock. A plain UID allowlist ca
 
 ## Verification
 Source reviewed and personal UID/name data removed. Reader protocol, relay polarity, and hardware behaviour still require bench testing.
+
+## Hardware guide
+
+See [Wiring diagrams and hardware test plan](WIRING_AND_TESTING.md) before connecting components.
