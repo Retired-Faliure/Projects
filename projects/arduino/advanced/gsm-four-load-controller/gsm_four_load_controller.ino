@@ -2,7 +2,9 @@
 #include <SoftwareSerial.h> //Create software serial object to communicate with SIM800L
 SoftwareSerial GSM(8, 9);   //SIM800L Tx & Rx is connected to Arduino #8 & #9
 
-// Replace both placeholders with the complete authorized phone numbers, including country code.\nString phone_no1 = "SET_AUTHORIZED_NUMBER_1";\nString phone_no2 = "SET_AUTHORIZED_NUMBER_2"; 
+// Replace both placeholders with the complete authorized phone numbers, including country code.
+String phone_no1 = "SET_AUTHORIZED_NUMBER_1";
+String phone_no2 = "SET_AUTHORIZED_NUMBER_2"; 
 
 String        RxString  = ""; // Will hold the incoming String  from the GSM shield
 char          RxChar    = ' ';
@@ -34,7 +36,14 @@ initModule("AT+CMGF=1","OK",1000);         //Set SMS mode to ASCII
 initModule("AT+CNMI=2,2,0,0,0","OK",1000); //Set device to read SMS if available and print to serial
 Serial.println("Initialized Successfully"); 
   
-load1 = EEPROM.read(1);\nload2 = EEPROM.read(2);\nload3 = EEPROM.read(3);\nload4 = EEPROM.read(4);\nif (load1 > 1) load1 = 1;\nif (load2 > 1) load2 = 1;\nif (load3 > 1) load3 = 1;\nif (load4 > 1) load4 = 1;
+load1 = EEPROM.read(1);
+load2 = EEPROM.read(2);
+load3 = EEPROM.read(3);
+load4 = EEPROM.read(4);
+if (load1 > 1) load1 = 1;
+if (load2 > 1) load2 = 1;
+if (load3 > 1) load3 = 1;
+if (load4 > 1) load4 = 1;
 
 relays();
 
@@ -82,14 +91,20 @@ if(GSM_Msg=="alloff"){load1=1, load2=1, load3=1, load4=1; sendSMS(GSM_Nr,"Ok All
 if(GSM_Msg=="loadstatus"){
 String loadst = "";
 
-if(load1==0){loadst="Load1 On\r\n";}
-        else{loadst="Load1 Off\r\n";}
+if(load1==0){loadst="Load1 On\r
+";}
+        else{loadst="Load1 Off\r
+";}
         
-if(load2==0){loadst=loadst + "Load2 On\r\n";}
-        else{loadst=loadst + "Load2 Off\r\n";}
+if(load2==0){loadst=loadst + "Load2 On\r
+";}
+        else{loadst=loadst + "Load2 Off\r
+";}
         
-if(load3==0){loadst=loadst + "Load3 On\r\n";}
-        else{loadst=loadst + "Load3 Off\r\n";}
+if(load3==0){loadst=loadst + "Load3 On\r
+";}
+        else{loadst=loadst + "Load3 Off\r
+";}
         
 if(load4==0){loadst=loadst + "Load4 On";}
         else{loadst=loadst + "Load4 Off";}
@@ -122,7 +137,8 @@ digitalWrite(Relay4, load4);
 
 // Send SMS 
 void sendSMS(String number, String msg){
-GSM.print("AT+CMGS=\"");GSM.print(number);GSM.println("\"\r\n"); //AT+CMGS=”Mobile Number” <ENTER> - Assigning recipient’s mobile number
+GSM.print("AT+CMGS=\"");GSM.print(number);GSM.println("\"\r
+"); //AT+CMGS=”Mobile Number” <ENTER> - Assigning recipient’s mobile number
 delay(500);
 GSM.println(msg); // Message contents
 delay(500);
