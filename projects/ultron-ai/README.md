@@ -1,7 +1,5 @@
 # ULTRON AI Desktop Assistant
 
-<badge-placeholder/>
-
 **Status: engineering baseline published — runtime validation and release hardening remain in progress.**
 
 ULTRON is a Gemini-powered desktop assistant with voice interaction, desktop and browser automation, a developer-agent workflow, local memory, system monitoring, and an optional web dashboard.
