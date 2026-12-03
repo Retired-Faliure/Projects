@@ -634,8 +634,13 @@ class AdminPage(tb.Frame):
         tb.Button(dlg, text='Browse', command=browse).grid(row=4,column=2)
 
         def save():
-            name = name_e.get().strip(); avail = int(avail_e.get().strip() or 0); health = health_e.get().strip()
-            fare = Decimal(fare_e.get().strip() or '0').quantize(Decimal('0.01'))
+            try:
+                name, avail, health, fare = parse_model_fields(
+                    name_e.get(), avail_e.get() or "0", health_e.get(), fare_e.get() or "0"
+                )
+            except ValueError as exc:
+                messagebox.showerror("Invalid model details", str(exc))
+                return
             p = img_path.get().strip()
             img_target = row[4]
             if p and os.path.exists(p):
