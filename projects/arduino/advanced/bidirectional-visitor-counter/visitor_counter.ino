@@ -18,7 +18,7 @@ unsigned long sequenceStarted = 0;
 const unsigned long SEQUENCE_TIMEOUT_MS = 1500;
 
 void displayCount() {
-  for (byte i = 0; i < 7; ++i) digitalWrite(SEGMENTS[i], DIGITS[people][i] ? LOW : HIGH);
+  for (byte i = 0; i < 7; ++i) digitalWrite(SEGMENTS[i], DIGITS[people][i] ? HIGH : LOW);
 }
 
 void setup() {
