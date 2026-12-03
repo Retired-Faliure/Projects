@@ -18,3 +18,7 @@ A single-digit display caps the count at nine. Closely spaced people, tailgating
 
 ## Verification
 Source reviewed. Confirm display type, segment order, and sensor output polarity before powering the circuit.
+
+## Hardware guide
+
+See [Wiring diagrams and hardware test plan](WIRING_AND_TESTING.md) before connecting components.
