@@ -28,3 +28,26 @@ Each project has its own source and README. Python projects include a `requireme
 
 ## Verification status
 Source-level review and documentation have been prepared. Hardware-dependent projects still require upload and bench testing on the exact board, sensor modules, display revision and wiring. Pin maps and calibration values are documented as assumptions where appropriate.
+
+## Advanced project collection
+
+Ten additional projects curated from the larger uploaded collection. Each project has its own folder, source, and setup guide.
+
+| Project | Platform | What it demonstrates |
+|---|---|---|
+| [ESP32 Gesture-Controlled Mecanum Rover](advanced/gesture-mecanum-rover/) | 2 × ESP32 | MPU6050 gesture input, ESP-NOW wireless link, four-wheel mecanum motion |
+| [Wireless Sign-Language Glove Prototype](advanced/wireless-sign-language-glove/) | Arduino Mega | Flex sensors, FSRs, threshold-based gesture vocabulary, Bluetooth serial |
+| [Smart Weighing Scale](advanced/smart-weighing-scale/) | Uno + HX711 + Python | Load-cell measurement, stable sample detection, InfluxDB logging |
+| [Fingerprint Attendance Terminal](advanced/fingerprint-attendance/) | Arduino Uno | Fingerprint enrollment/lookup, LCD menu, EEPROM ID tracking |
+| [Dual-Axis Solar Tracker](advanced/dual-axis-solar-tracker/) | Arduino Uno | Four-LDR tracking, dual servos, INA219 current measurement |
+| [Six-Slot Smart Parking Demonstrator](advanced/six-slot-smart-parking/) | Arduino Uno | Six occupancy sensors, LCD status, timed servo barrier |
+| [Bidirectional Visitor Counter](advanced/bidirectional-visitor-counter/) | Arduino Uno | Two-sensor direction detection and seven-segment count |
+| [Follow-Me Robot](advanced/follow-me-robot/) | Arduino Uno | IR sensing, ultrasonic range checks, four-motor drive |
+| [GSM Four-Load Controller](advanced/gsm-four-load-controller/) | Arduino Uno + GSM | SMS-controlled relay channels, authorized sender check, EEPROM state |
+| [Advanced Project Sources](advanced/) | Mixed | Source code and project-specific wiring/setup notes |
+
+### Curated collection notes
+- Ten distinct projects were selected from the uploaded archive; duplicate radar examples and simple single-component exercises were not repeated.
+- Personal phone numbers and the original receiver ESP32 MAC address were removed or replaced with configuration placeholders.
+- Project documentation records required libraries, wiring assumptions, limitations, and verification status.
+- Source-level review is not the same as compiling or testing on hardware. Each build still needs a board-specific upload and bench test.
