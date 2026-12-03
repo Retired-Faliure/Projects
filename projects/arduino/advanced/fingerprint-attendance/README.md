@@ -29,3 +29,7 @@ The sketch is an attendance-terminal foundation. It identifies sensor template I
 
 ## Verification
 Source reviewed and the previously disabled sensor-password check has been enabled. No sensor hardware test has been performed.
+
+## Hardware guide
+
+See [Wiring diagrams and hardware test plan](WIRING_AND_TESTING.md) before connecting components.
